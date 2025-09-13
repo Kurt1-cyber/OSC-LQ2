@@ -1,0 +1,17 @@
+Content:
+A
+B
+C
+Subject Code: CS 310
+Subject Title: Communication and Networking
+Subject Instructor: Dr. April S. Evangelista
+1
+2
+3
+Subject Code: CS 301
+Subject Title: Operating System
+Subject Instructor: Cliff Owen Pascua
+X
+Y
+Z
+
